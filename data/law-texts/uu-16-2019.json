@@ -1,0 +1,17 @@
+{
+ "id": "uu-16-2019",
+ "nama": "Undang-Undang Nomor 16 Tahun 2019 tentang Perubahan atas Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan",
+ "sumber": "api-law.crpg.info — teks resmi JDIH BPK (format AKN). Kalau ada selisih, dokumen resmi yang berlaku.",
+ "jumlah_pasal": 2,
+ "pasal": [
+  {
+   "nomor": "7",
+   "isi": "(1) Perkawinan hanya diizinkan apabila pria dan wanita sudah mencapai umur 19 (sembilan belas) tahun.\n(2) Dalam hal terjadi penyimpangan terhadap ketentuan umur sebagaimana dimaksud pada ayat (1), orang tua pihak pria dan/atau orang tua pihak wanita dapat meminta dispensasi kepada Pengadilan dengan alasan sangat mendesak disertai bukti-bukti pendukung yang cukup.\n(3) Pemberian dispensasi oleh Pengadilan sebagaimana dimaksud pada ayat (2) wajib mendengarkan pendapat kedua belah calon mempelai yang akan melangsungkan perkawinan.\n(4) Ketentuan-ketentuan mengenai keadaan seorang atau kedua orang tua calon mempelai sebagaimana dimaksud dalam Pasal 6 ayat (3) dan ayat (4) berlaku juga ketentuan mengenai permintaan dispensasi sebagaimana dimaksud pada ayat (2) dengan tidak mengurangi ketentuan sebagaimana dimaksud dalam Pasal 6 ayat (6).\n"
+  },
+  {
+   "nomor": "65A",
+   "isi": "Pada saat Undang-Undang ini mulai berlaku, permohonan perkawinan yang telah didaftarkan berdasarkan Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan, tetap dilanjutkan prosesnya sesuai dengan ketentuan Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan.\nPasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan."
+  }
+ ],
+ "catatan": "Diperbaiki 10 Des 2026 (batch tambah UU): hapus 2 fragmen artefak scan 'SK No 006?...', 'ayat (41' -> 'ayat (4)', 'L974' -> '1974'; pisah Pasal 65A dari Pasal 7 (instruksi penyisipan dihapus dari isi Pasal 7, entri 65 -> 65A)."
+}

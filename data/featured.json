@@ -1,0 +1,842 @@
+{
+ "disclaimer": "Ringkasan ditulis dengan bahasa sederhana berdasarkan teks resmi UU. Untuk kepastian hukum, baca teks asli UU melalui tautan resmi. Informasi ini bersifat edukasi, BUKAN nasihat hukum.",
+ "featured": [
+  {
+   "catatan": "Berlaku sejak 2 Januari 2026, menggantikan KUHP lama (WvS). Diubah oleh UU No. 1 Tahun 2026 tentang Penyesuaian Pidana — sebagian pasal (termasuk Pasal 473 pemerkosaan) diperbarui; ancaman Pasal 458 dan 466 tidak berubah.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2023",
+   "id": "uu-1-2023",
+   "kategori": "Pidana",
+   "nama": "KUHP",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 15 tahun",
+     "isi": "Menghilangkan nyawa orang lain dengan sengaja.",
+     "pasal": "Pasal 458"
+    },
+    {
+     "ancaman": "Pidana mati / seumur hidup / maks. 20 tahun",
+     "isi": "Pembunuhan yang direncanakan terlebih dahulu.",
+     "pasal": "Pasal 459"
+    },
+    {
+     "ancaman": "Maks. 2,5 tahun",
+     "isi": "Menganiaya orang lain sampai sakit atau terluka — memukul, menampar, menendang.",
+     "pasal": "Pasal 466"
+    },
+    {
+     "ancaman": "Maks. 12 tahun",
+     "isi": "Pemerkosaan; terhadap Anak maks. 15 tahun (versi UU 1/2026).",
+     "pasal": "Pasal 473"
+    },
+    {
+     "ancaman": "Maks. 5 tahun",
+     "isi": "Mengambil barang orang lain tanpa izin.",
+     "pasal": "Pasal 476"
+    },
+    {
+     "ancaman": "Maks. 4 tahun",
+     "isi": "Membujuk dengan tipu muslihat supaya menyerahkan uang/barang.",
+     "pasal": "Pasal 492"
+    }
+   ],
+   "pdf": "https://jdih.bantenprov.go.id/storage/places/peraturan/2023uu001_1703218176.pdf",
+   "pdf_label": "PDF asli (JDIH Banten, salinan resmi UU 1/2023)",
+   "ringkasan": "Kitab Undang-Undang Hukum Pidana yang baru — aturan utama tentang kejahatan di Indonesia: pembunuhan, pencurian, penipuan, penganiayaan, dan ratusan tindak pidana lainnya. Menggantikan KUHP peninggalan kolonial.",
+   "status": "Diubah",
+   "tahun": 2023,
+   "judul": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana",
+   "nomor": 1,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-1-2023"
+  },
+  {
+   "catatan": "Bukan undang-undang, melainkan Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek, Staatsblad 1847:23) yang masih berlaku sebagai hukum perdata Indonesia.",
+   "dpr": "https://peraturan.bpk.go.id/",
+   "id": "kuhperdata",
+   "kategori": "Perdata",
+   "nama": "KUHPerdata",
+   "pasal_penting": [
+    {
+     "ancaman": "Ganti rugi (perdata)",
+     "isi": "Tidak memenuhi isi perjanjian (ingkar janji).",
+     "pasal": "Pasal 1243"
+    },
+    {
+     "ancaman": "Ganti rugi (perdata)",
+     "isi": "Perbuatan melawan hukum yang merugikan orang lain wajib diganti kerugiannya.",
+     "pasal": "Pasal 1365"
+    },
+    {
+     "ancaman": "Ganti rugi (perdata)",
+     "isi": "Perbuatan yang menimbulkan kerugian karena kelalaian.",
+     "pasal": "Pasal 1366"
+    }
+   ],
+   "ringkasan": "Aturan utama hukum perdata: perjanjian, utang-piutang, jual-beli, sewa, waris, dan ganti rugi. Jika ada yang melanggar perjanjian, penyelesaiannya lewat gugatan perdata — bukan penjara.",
+   "status": "Berlaku",
+   "tahun": 1847,
+   "judul": "Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek)",
+   "pasal_id": "",
+   "dpr_label": "Lihat di JDIH BPK"
+  },
+  {
+   "catatan": "Menggantikan KUHAP lama (UU No. 8 Tahun 1981) yang statusnya kini Dicabut. Isi lengkap 371 pasal tersedia di aplikasi — ketuk tombol \"Baca isi lengkap UU ini\" di bawah.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2025",
+   "id": "uu-20-2025",
+   "kategori": "Pidana",
+   "nama": "KUHAP 2025",
+   "pasal_penting": [],
+   "ringkasan": "Kitab Undang-Undang Hukum Acara Pidana yang baru — mengatur cara penegakan hukum pidana berjalan: penangkapan, penahanan, penyidikan, penuntutan, hingga persidangan. Pengganti KUHAP 1981.",
+   "status": "Berlaku",
+   "tahun": 2025,
+   "judul": "Undang-Undang Nomor 20 Tahun 2025 tentang Kitab Undang-Undang Hukum Acara Pidana",
+   "nomor": 20,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-20-2025"
+  },
+  {
+   "catatan": "UU No. 1 Tahun 2024 Pasal II: ketentuan Pasal 27 ayat (1), 27A, 28 ayat (2)–(3), 36, 45 ayat (1),(2),(4),(5),(6),(7), dan 45A ayat (2),(3) berlaku hanya sampai KUHP (UU 1/2023) berlaku, yaitu 2 Januari 2026. Sejak itu, tindak pidana yang tadinya diatur pasal-pasal tersebut beralih ke KUHP.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2024",
+   "id": "uu-1-2024",
+   "kategori": "Digital & ITE",
+   "nama": "UU ITE",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 10 tahun / denda Rp10 M (berlaku s.d. 1 Jan 2026)",
+     "isi": "Mendistribusikan muatan perjudian elektronik.",
+     "pasal": "Pasal 27 ayat (2)"
+    },
+    {
+     "ancaman": "Maks. 2 tahun / denda Rp400 jt (berlaku s.d. 1 Jan 2026)",
+     "isi": "Pencemaran nama baik melalui media elektronik.",
+     "pasal": "Pasal 27A"
+    },
+    {
+     "ancaman": "Maks. 6 tahun / denda Rp1 M (berlaku s.d. 1 Jan 2026)",
+     "isi": "Pemerasan atau pengancaman melalui media elektronik.",
+     "pasal": "Pasal 27B"
+    },
+    {
+     "ancaman": "Maks. 6 tahun / denda Rp1 M (berlaku s.d. 1 Jan 2026)",
+     "isi": "Menyebarkan ujaran kebencian SARA lewat elektronik.",
+     "pasal": "Pasal 28 ayat (2)"
+    }
+   ],
+   "ringkasan": "Aturan tentang informasi dan transaksi elektronik: pencemaran nama baik online, ujaran kebencian, judi online, pemerasan elektronik, dan transaksi digital. Perubahan kedua (UU 1/2024) memperbarui banyak ketentuan — dan sebagian pidananya kini beralih ke KUHP baru.",
+   "status": "Berlaku",
+   "tahun": 2024,
+   "judul": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang nomor 11 tahun 2008 tentang Informasi dan Transaksi Elektronik",
+   "nomor": 1,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-1-2024"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2022",
+   "id": "uu-27-2022",
+   "kategori": "Digital & ITE",
+   "nama": "UU PDP",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 5 tahun / denda Rp5 M",
+     "isi": "Memperoleh atau mengumpulkan data pribadi tanpa hak.",
+     "pasal": "Pasal 67"
+    },
+    {
+     "ancaman": "Maks. 4 tahun / denda Rp4 M",
+     "isi": "Mengungkapkan data pribadi tanpa hak.",
+     "pasal": "Pasal 67"
+    },
+    {
+     "ancaman": "Maks. 6 tahun / denda Rp6 M",
+     "isi": "Membuat data pribadi palsu atau memalsukan data pribadi.",
+     "pasal": "Pasal 68"
+    }
+   ],
+   "ringkasan": "Aturan pelindungan data pribadi: siapa pun yang mengambil, menyebarkan, atau memakai data pribadi orang lain tanpa izin bisa dipidana. Berlaku untuk perusahaan, aplikasi, maupun perorangan.",
+   "status": "Berlaku",
+   "tahun": 2022,
+   "judul": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+   "nomor": 27,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-27-2022"
+  },
+  {
+   "catatan": "Menggantikan sebagian besar ketentuan UU No. 13 Tahun 2003 tentang Ketenagakerjaan (status UU 13/2003 kini Dicabut). Aturan pesangon ada di Pasal 81 (perubahan Pasal 156 UU 13/2003).",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2023",
+   "id": "uu-6-2023",
+   "kategori": "Ketenagakerjaan",
+   "nama": "UU Cipta Kerja",
+   "pasal_penting": [
+    {
+     "ancaman": "Wajib bayar pesangon",
+     "isi": "Pengusaha wajib membayar uang pesangon, penghargaan masa kerja, dan penggantian hak saat PHK.",
+     "pasal": "Pasal 156"
+    },
+    {
+     "ancaman": "Sanksi administratif",
+     "isi": "Gubernur wajib menetapkan Upah Minimum Provinsi; pengusaha wajib membayar paling sedikit upah minimum.",
+     "pasal": "Pasal 88C"
+    }
+   ],
+   "ringkasan": "Undang-undang yang mengubah banyak aturan ketenagakerjaan sekaligus: pesangon, upah minimum, jam kerja, dan perizinan berusaha. Paling sering dicari pekerja soal PHK dan upah.",
+   "status": "Berlaku",
+   "tahun": 2023,
+   "judul": "Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang nomor 2 tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "nomor": 6,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-6-2023"
+  },
+  {
+   "catatan": "Diubah oleh UU No. 16 Tahun 2019: batas usia menikah kini 19 tahun untuk pria dan wanita.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/1974",
+   "id": "uu-1-1974",
+   "kategori": "Keluarga",
+   "nama": "UU Perkawinan",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Batas usia menikah: 19 tahun untuk pria dan wanita (UU 16/2019); dispensasi dari pengadilan jika ada alasan sangat mendesak.",
+     "pasal": "Pasal 7"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Kewajiban suami-istri: suami melindungi dan memberi nafkah; istri mengatur rumah tangga — dengan kesetaraan yang berkembang lewat putusan pengadilan.",
+     "pasal": "Pasal 34"
+    }
+   ],
+   "ringkasan": "Aturan dasar perkawinan di Indonesia: syarat nikah, usia minimal, hak dan kewajiban suami-istri, serta perceraian. Berlaku untuk semua agama dengan pencatatan sesuai ketentuan masing-masing.",
+   "status": "Berlaku",
+   "tahun": 1974,
+   "judul": "Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan",
+   "nomor": 1,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-1-1974"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/1999",
+   "id": "uu-8-1999",
+   "kategori": "Konsumen",
+   "nama": "UU Perlindungan Konsumen",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Larangan bagi pelaku usaha: menjual barang tidak sesuai janji, label, atau iklan.",
+     "pasal": "Pasal 8"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Pelaku usaha wajib memberi ganti rugi dalam 7 hari setelah transaksi.",
+     "pasal": "Pasal 19"
+    },
+    {
+     "ancaman": "Maks. 5 tahun / denda Rp2 M",
+     "isi": "Sanksi bagi pelaku usaha yang melanggar larangan Pasal 8, 9, 10, dan lainnya.",
+     "pasal": "Pasal 62 ayat (1)"
+    }
+   ],
+   "ringkasan": "Aturan yang melindungi pembeli: barang harus sesuai janji dan iklan, penjual wajib mengganti rugi barang cacat, dan konsumen bisa mengadu ke BPSK jika dirugikan.",
+   "status": "Berlaku",
+   "tahun": 1999,
+   "judul": "Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen",
+   "nomor": 8,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-8-1999"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2009",
+   "id": "uu-22-2009",
+   "kategori": "Lalu Lintas",
+   "nama": "UU Lalu Lintas",
+   "pasal_penting": [
+    {
+     "ancaman": "Kurungan maks. 4 bulan / denda Rp1 jt",
+     "isi": "Berkendara tanpa SIM.",
+     "pasal": "Pasal 281"
+    },
+    {
+     "ancaman": "Kurungan maks. 1 bulan / denda Rp250 rb",
+     "isi": "Tidak memakai helm SNI.",
+     "pasal": "Pasal 291"
+    },
+    {
+     "ancaman": "Kurungan maks. 2 bulan / denda Rp500 rb",
+     "isi": "Melanggar rambu atau marka jalan.",
+     "pasal": "Pasal 287"
+    },
+    {
+     "ancaman": "Maks. 6 tahun / denda Rp12 jt",
+     "isi": "Kecelakaan karena kelalaian yang mengakibatkan mati.",
+     "pasal": "Pasal 310"
+    },
+    {
+     "ancaman": "Maks. 12 tahun",
+     "isi": "Mengemudi dengan cara yang sengaja membahayakan hingga mengakibatkan mati.",
+     "pasal": "Pasal 311"
+    }
+   ],
+   "ringkasan": "Aturan berkendara di jalan: SIM, helm, rambu, dan sanksi kecelakaan. Pelanggaran ringan didenda, kecelakaan yang menimbulkan korban bisa dipenjara.",
+   "status": "Diubah",
+   "tahun": 2009,
+   "judul": "Undang-Undang Nomor 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan",
+   "nomor": 22,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-22-2009"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/1999",
+   "id": "uu-31-1999",
+   "kategori": "Keuangan",
+   "nama": "UU Tipikor",
+   "pasal_penting": [
+    {
+     "ancaman": "Seumur hidup / min. 4 maks. 20 tahun",
+     "isi": "Merugikan keuangan negara untuk memperkaya diri sendiri atau orang lain.",
+     "pasal": "Pasal 2"
+    },
+    {
+     "ancaman": "Seumur hidup / min. 1 maks. 20 tahun",
+     "isi": "Menyalahgunakan kewenangan karena jabatan sehingga merugikan negara.",
+     "pasal": "Pasal 3"
+    },
+    {
+     "ancaman": "Min. 1 maks. 5 tahun",
+     "isi": "Memberi suap kepada pegawai negeri atau penyelenggara negara.",
+     "pasal": "Pasal 5"
+    },
+    {
+     "ancaman": "Seumur hidup / min. 4 maks. 20 tahun",
+     "isi": "Menerima suap.",
+     "pasal": "Pasal 12 huruf a"
+    },
+    {
+     "ancaman": "Seumur hidup / min. 4 maks. 20 tahun",
+     "isi": "Menerima gratifikasi terkait jabatan; bebas jika lapor ke KPK dalam 30 hari kerja.",
+     "pasal": "Pasal 12B"
+    }
+   ],
+   "ringkasan": "Undang-undang pemberantasan korupsi: merugikan negara, suap, gratifikasi, dan penyalahgunaan jabatan — semuanya diancam penjara berat, sebagian hingga seumur hidup.",
+   "status": "Berlaku",
+   "tahun": 1999,
+   "judul": "Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi",
+   "nomor": 31,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-31-1999"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2009",
+   "id": "uu-35-2009",
+   "kategori": "Pidana",
+   "nama": "UU Narkotika",
+   "pasal_penting": [
+    {
+     "ancaman": "Min. 4 maks. 12 tahun",
+     "isi": "Menanam atau memelihara tanaman narkotika golongan I.",
+     "pasal": "Pasal 111"
+    },
+    {
+     "ancaman": "Min. 4 maks. 12 tahun",
+     "isi": "Memiliki atau menyimpan narkotika golongan I bukan tanaman.",
+     "pasal": "Pasal 112"
+    },
+    {
+     "ancaman": "Seumur hidup / min. 5 maks. 20 tahun",
+     "isi": "Menjual atau menjadi perantara jual-beli narkotika golongan I.",
+     "pasal": "Pasal 114"
+    },
+    {
+     "ancaman": "Maks. 4 tahun",
+     "isi": "Memakai narkotika golongan I untuk diri sendiri.",
+     "pasal": "Pasal 127"
+    }
+   ],
+   "ringkasan": "Aturan tentang narkotika: pemakai, pemilik, pengedar, dan penanam — semuanya dipidana, dengan ancaman paling berat untuk pengedar. Pecandu dapat menjalani rehabilitasi.",
+   "status": "Berlaku",
+   "tahun": 2009,
+   "judul": "Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika",
+   "nomor": 35,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-35-2009"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2017",
+   "id": "uu-7-2017",
+   "kategori": "Pemilu & Politik",
+   "nama": "UU Pemilu",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 2 tahun / denda Rp24 jt",
+     "isi": "Politik uang saat kampanye.",
+     "pasal": "Pasal 523 ayat (1)"
+    },
+    {
+     "ancaman": "Maks. 4 tahun / denda Rp48 jt",
+     "isi": "Politik uang saat masa tenang.",
+     "pasal": "Pasal 523 ayat (2)"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp36 jt",
+     "isi": "Politik uang saat hari pemungutan suara.",
+     "pasal": "Pasal 523 ayat (3)"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp36 jt",
+     "isi": "Menerima imbalan untuk memilih calon tertentu.",
+     "pasal": "Pasal 515"
+    }
+   ],
+   "ringkasan": "Aturan pemilihan umum: kampanye, pemungutan suara, dan larangan politik uang. Memberi maupun menerima uang untuk memengaruhi pilihan sama-sama bisa dipidana.",
+   "status": "Diubah",
+   "tahun": 2017,
+   "judul": "Undang-Undang Nomor 7 Tahun 2017 tentang Pemilihan Umum",
+   "nomor": 7,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-7-2017"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2023",
+   "id": "uu-17-2023",
+   "kategori": "Kesehatan",
+   "nama": "UU Kesehatan",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Setiap orang berhak atas kesehatan dan pelayanan kesehatan yang bermutu.",
+     "pasal": "Pasal 4"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp250 jt (luka berat); maks. 5 tahun / Rp500 jt (mati)",
+     "isi": "Kelalaian tenaga medis yang mengakibatkan luka berat atau mati (malpraktik).",
+     "pasal": "Pasal 440"
+    }
+   ],
+   "ringkasan": "Undang-undang kesehatan yang baru: hak atas layanan kesehatan, kewajiban tenaga medis, dan sanksi malpraktik. Menggantikan banyak aturan kesehatan lama sekaligus.",
+   "status": "Berlaku",
+   "tahun": 2023,
+   "judul": "Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan",
+   "nomor": 17,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-17-2023"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2003",
+   "id": "uu-20-2003",
+   "kategori": "Pendidikan",
+   "nama": "UU Sisdiknas",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Setiap warga negara berhak mendapat pendidikan yang bermutu.",
+     "pasal": "Pasal 5"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Pemerintah wajib menyelenggarakan pendidikan bermutu dan membiayai pendidikan dasar usia 7–15 tahun.",
+     "pasal": "Pasal 11"
+    }
+   ],
+   "ringkasan": "Aturan sistem pendidikan nasional: hak setiap warga atas pendidikan, kewajiban pemerintah menyediakan pendidikan bermutu, dan jalur pendidikan formal maupun nonformal.",
+   "status": "Berlaku",
+   "tahun": 2003,
+   "judul": "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional",
+   "nomor": 20,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-20-2003"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2009",
+   "id": "uu-32-2009",
+   "kategori": "Lingkungan",
+   "nama": "UU Lingkungan Hidup",
+   "pasal_penting": [
+    {
+     "ancaman": "Min. 3 maks. 10 tahun / denda Rp3–10 M",
+     "isi": "Perbuatan yang mengakibatkan dilampauinya baku mutu udara, air, atau laut.",
+     "pasal": "Pasal 98"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp3 M",
+     "isi": "Membuang limbah tanpa izin.",
+     "pasal": "Pasal 104"
+    }
+   ],
+   "ringkasan": "Aturan perlindungan lingkungan: siapa pun yang mencemari air, udara, atau tanah — termasuk perusahaan yang membuang limbah sembarangan — bisa dipidana.",
+   "status": "Diubah",
+   "tahun": 2009,
+   "judul": "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup",
+   "nomor": 32,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-32-2009"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2007",
+   "id": "uu-40-2007",
+   "kategori": "Keuangan",
+   "nama": "UU Perseroan Terbatas",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Pemegang saham hanya bertanggung jawab sebesar saham yang dimilikinya (tanggung jawab terbatas).",
+     "pasal": "Pasal 3"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Direksi bertanggung jawab penuh atas pengurusan perseroan; jika lalai dan merugikan, direksi menanggung secara pribadi.",
+     "pasal": "Pasal 97"
+    }
+   ],
+   "ringkasan": "Aturan tentang perusahaan berbentuk PT: pendirian, modal, tanggung jawab pemegang saham yang terbatas, dan kewajiban direksi. Dasar hukum untuk semua PT di Indonesia.",
+   "status": "Diubah",
+   "tahun": 2007,
+   "judul": "Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas",
+   "nomor": 40,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-40-2007"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2022",
+   "id": "uu-12-2022",
+   "kategori": "Pidana",
+   "nama": "UU TPKS",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 9 bulan / denda Rp10 jt",
+     "isi": "Pelecehan seksual nonfisik (siulan, komentar cabul).",
+     "pasal": "Pasal 5"
+    },
+    {
+     "ancaman": "Maks. 4 tahun / denda Rp50 jt",
+     "isi": "Pelecehan seksual fisik.",
+     "pasal": "Pasal 6"
+    },
+    {
+     "ancaman": "Maks. 9 tahun / denda Rp200 jt",
+     "isi": "Pemaksaan perkawinan.",
+     "pasal": "Pasal 10"
+    },
+    {
+     "ancaman": "Maks. 15 tahun / denda Rp1 M",
+     "isi": "Eksploitasi seksual dan perbudakan seksual.",
+     "pasal": "Pasal 12 & 13"
+    },
+    {
+     "ancaman": "Maks. 4 tahun / denda Rp200 jt",
+     "isi": "Kekerasan seksual berbasis elektronik (menyebarkan foto/video intim).",
+     "pasal": "Pasal 14"
+    },
+    {
+     "ancaman": "Ancaman ditambah 1/3",
+     "isi": "Pemberatan jika pelaku keluarga, tenaga kesehatan, pendidik, pejabat, atau korban adalah Anak.",
+     "pasal": "Pasal 15"
+    }
+   ],
+   "ringkasan": "Undang-undang tindak pidana kekerasan seksual: pelecehan, pemerkosaan, pemaksaan perkawinan, eksploitasi, hingga kekerasan seksual online. Korban berhak atas perlindungan, pendampingan, dan restitusi.",
+   "status": "Berlaku",
+   "tahun": 2022,
+   "judul": "Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual",
+   "nomor": 12,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-12-2022"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2004",
+   "id": "uu-23-2004",
+   "kategori": "Keluarga",
+   "nama": "UU KDRT",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 5 tahun / denda Rp15 jt",
+     "isi": "Kekerasan fisik dalam rumah tangga.",
+     "pasal": "Pasal 44"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp9 jt",
+     "isi": "Kekerasan psikis dalam rumah tangga.",
+     "pasal": "Pasal 45"
+    },
+    {
+     "ancaman": "Maks. 12 tahun / denda Rp36 jt",
+     "isi": "Kekerasan seksual dalam rumah tangga.",
+     "pasal": "Pasal 46"
+    },
+    {
+     "ancaman": "Maks. 3 tahun / denda Rp15 jt",
+     "isi": "Penelantaran dalam rumah tangga (tidak memberi nafkah).",
+     "pasal": "Pasal 49"
+    }
+   ],
+   "ringkasan": "Undang-undang penghapusan kekerasan dalam rumah tangga: kekerasan fisik, psikis, seksual, dan penelantaran di dalam rumah tangga adalah tindak pidana — bukan urusan pribadi keluarga.",
+   "status": "Berlaku",
+   "tahun": 2004,
+   "judul": "Undang-Undang Nomor 23 Tahun 2004 tentang Penghapusan Kekerasan dalam Rumah Tangga",
+   "nomor": 23,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-23-2004"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2014",
+   "id": "uu-35-2014",
+   "kategori": "Keluarga",
+   "nama": "UU Perlindungan Anak",
+   "pasal_penting": [
+    {
+     "ancaman": "Min. 5 maks. 15 tahun / denda Rp5 M",
+     "isi": "Persetubuhan dengan Anak; ditambah 1/3 jika pelaku orang tua, wali, pengasuh, atau pendidik.",
+     "pasal": "Pasal 81"
+    },
+    {
+     "ancaman": "Min. 5 maks. 15 tahun / denda Rp5 M",
+     "isi": "Pencabulan terhadap Anak; ditambah 1/3 jika pelaku orang tua, wali, pengasuh, atau pendidik.",
+     "pasal": "Pasal 82"
+    }
+   ],
+   "ringkasan": "Aturan perlindungan anak: siapa pun yang melakukan kekerasan seksual terhadap anak diancam penjara berat. Persetujuan anak tidak sah secara hukum — anak selalu dilindungi.",
+   "status": "Berlaku",
+   "tahun": 2014,
+   "judul": "Undang-Undang Nomor 35 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2002 Tentang Perlindungan Anak",
+   "nomor": 35,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-35-2014"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/1999",
+   "id": "uu-39-1999",
+   "kategori": "Pidana",
+   "nama": "UU HAM",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Hak yang tidak dapat dikurangi dalam keadaan apa pun: hak hidup, bebas dari penyiksaan, kebebasan pribadi, pikiran dan hati nurani, beragama, tidak diperbudak, dan tidak dituntut atas dasar hukum yang berlaku surut.",
+     "pasal": "Pasal 4"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Setiap orang berhak untuk hidup, mempertahankan hidup, dan meningkatkan taraf kehidupannya.",
+     "pasal": "Pasal 9"
+    }
+   ],
+   "ringkasan": "Undang-undang hak asasi manusia: hak-hak dasar yang dimiliki setiap orang dan tidak boleh dilanggar — termasuk hak hidup dan kebebasan dari penyiksaan.",
+   "status": "Berlaku",
+   "tahun": 1999,
+   "judul": "Undang-Undang Nomor 39 Tahun 1999 tentang Hak Asasi Manusia",
+   "nomor": 39,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-39-1999"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2014",
+   "id": "uu-28-2014",
+   "kategori": "Digital & ITE",
+   "nama": "UU Hak Cipta",
+   "pasal_penting": [
+    {
+     "ancaman": "Maks. 4 tahun / denda Rp1 M",
+     "isi": "Pelanggaran hak cipta.",
+     "pasal": "Pasal 113 ayat (3)"
+    },
+    {
+     "ancaman": "Maks. 10 tahun / denda Rp4 M",
+     "isi": "Pembajakan — menggandakan atau memakai karya tanpa izin untuk keuntungan.",
+     "pasal": "Pasal 113 ayat (4)"
+    }
+   ],
+   "ringkasan": "Aturan hak cipta: lagu, film, buku, dan perangkat lunak dilindungi. Menggandakan atau menyebarkan karya orang lain tanpa izin — termasuk bajakan — bisa dipidana hingga 10 tahun.",
+   "status": "Berlaku",
+   "tahun": 2014,
+   "judul": "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta",
+   "nomor": 28,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-28-2014"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/1999",
+   "id": "uu-5-1999",
+   "kategori": "Keuangan",
+   "nama": "UU Monopoli",
+   "pasal_penting": [
+    {
+     "ancaman": "Sanksi administratif KPPU",
+     "isi": "KPPU berwenang menjatuhkan sanksi administratif atas praktik monopoli dan persaingan usaha tidak sehat.",
+     "pasal": "Pasal 47"
+    },
+    {
+     "ancaman": "Denda Rp25–100 M / kurungan pengganti maks. 6 bulan",
+     "isi": "Sanksi pidana atas pelanggaran berat.",
+     "pasal": "Pasal 48 ayat (1)"
+    },
+    {
+     "ancaman": "Denda Rp5–25 M",
+     "isi": "Sanksi pidana atas pelanggaran lainnya.",
+     "pasal": "Pasal 48 ayat (2)"
+    }
+   ],
+   "ringkasan": "Aturan larangan monopoli dan persaingan usaha tidak sehat: perusahaan dilarang menguasai pasar secara tidak wajar atau bersekongkol menetapkan harga. Diawasi oleh KPPU.",
+   "status": "Diubah",
+   "tahun": 1999,
+   "judul": "Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat",
+   "nomor": 5,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-5-1999"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2014",
+   "id": "uu-23-2014",
+   "kategori": "Pemilu & Politik",
+   "nama": "UU Pemerintahan Daerah",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Kewajiban kepala daerah dan wakil kepala daerah, antara lain memegang teguh Pancasila dan UUD 1945, menaati peraturan, dan menjaga etika pemerintahan.",
+     "pasal": "Pasal 67"
+    }
+   ],
+   "ringkasan": "Aturan pemerintahan daerah: pembagian urusan antara pusat dan daerah, serta kewajiban kepala daerah. Dasar hukum otonomi daerah di Indonesia.",
+   "status": "Berlaku",
+   "tahun": 2014,
+   "judul": "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah",
+   "nomor": 23,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-23-2014"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2014",
+   "id": "uu-6-2014",
+   "kategori": "Pemilu & Politik",
+   "nama": "UU Desa",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Tugas dan wewenang kepala desa.",
+     "pasal": "Pasal 26"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Pendapatan desa, termasuk Dana Desa dari APBN.",
+     "pasal": "Pasal 72"
+    }
+   ],
+   "ringkasan": "Aturan tentang desa: kewenangan kepala desa, musyawarah desa, dan Dana Desa. Dana Desa wajib dikelola transparan dan dapat dipertanggungjawabkan.",
+   "status": "Diubah",
+   "tahun": 2014,
+   "judul": "Undang-Undang Nomor 6 Tahun 2014 tentang Desa",
+   "nomor": 6,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-6-2014"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2002",
+   "id": "uu-30-2002",
+   "kategori": "Keuangan",
+   "nama": "UU KPK",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "KPK berwenang menyelidiki, menyidik, dan menuntut korupsi yang melibatkan kerugian negara minimal Rp1 miliar, aparat penegak hukum, penyelenggara negara, atau yang meresahkan masyarakat.",
+     "pasal": "Pasal 11"
+    },
+    {
+     "ancaman": "—",
+     "isi": "KPK berwenang melakukan penyadapan, melarang bepergian ke luar negeri, dan memblokir rekening.",
+     "pasal": "Pasal 12"
+    }
+   ],
+   "ringkasan": "Undang-undang yang membentuk Komisi Pemberantasan Korupsi (KPK): lembaga independen yang menyelidiki dan menuntut korupsi, dengan wewenang penyadapan dan pemblokiran rekening.",
+   "status": "Diubah",
+   "tahun": 2002,
+   "judul": "Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi",
+   "nomor": 30,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-30-2002"
+  },
+  {
+   "catatan": "Status di indeks: Berlaku. Ada klaim di FAQ pasal.id bahwa UU ini dicabut UU 1/2023, tetapi status resminya di indeks tetap Berlaku — karena itu digunakan status indeks.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2007",
+   "id": "uu-21-2007",
+   "kategori": "Pidana",
+   "nama": "UU TPPO",
+   "pasal_penting": [
+    {
+     "ancaman": "Min. 3 maks. 15 tahun / denda Rp120–600 jt",
+     "isi": "Merekrut, mengangkut, atau menampung orang untuk dieksploitasi.",
+     "pasal": "Pasal 2"
+    },
+    {
+     "ancaman": "Min. 3 maks. 15 tahun / denda Rp120–600 jt",
+     "isi": "Memasukkan orang ke wilayah Indonesia untuk dieksploitasi.",
+     "pasal": "Pasal 3"
+    },
+    {
+     "ancaman": "Min. 3 maks. 15 tahun / denda Rp120–600 jt",
+     "isi": "Membawa WNI ke luar negeri untuk dieksploitasi.",
+     "pasal": "Pasal 4"
+    }
+   ],
+   "ringkasan": "Undang-undang pemberantasan perdagangan orang: merekrut atau mengirim orang dengan tipu daya untuk kerja paksa atau eksploitasi seksual diancam penjara berat.",
+   "status": "Berlaku",
+   "tahun": 2007,
+   "judul": "Undang-Undang Nomor 21 Tahun 2007 tentang Pemberantasan Tindak Pidana Perdagangan Orang",
+   "nomor": 21,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-21-2007"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2012",
+   "id": "uu-11-2012",
+   "kategori": "Pidana",
+   "nama": "UU SPPA",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Tujuan diversi: mencapai perdamaian antara korban dan Anak, menyelesaikan perkara di luar peradilan, menghindarkan Anak dari perampasan kemerdekaan.",
+     "pasal": "Pasal 6"
+    },
+    {
+     "ancaman": "—",
+     "isi": "Penahanan terhadap Anak hanya jika Anak berumur 14 tahun ke atas dan ancaman pidananya 7 tahun atau lebih.",
+     "pasal": "Pasal 32"
+    }
+   ],
+   "ringkasan": "Sistem peradilan pidana anak: anak yang berhadapan dengan hukum diperlakukan berbeda dari orang dewasa — diutamakan diversi (penyelesaian di luar pengadilan) dan penahanan dibatasi ketat.",
+   "status": "Berlaku",
+   "tahun": 2012,
+   "judul": "Undang-Undang Nomor 11 Tahun 2012 tentang Sistem Peradilan Pidana Anak",
+   "nomor": 11,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-11-2012"
+  },
+  {
+   "catatan": "UU ini mengubah sejumlah pasal KUHP (di antaranya Pasal 473 pemerkosaan). Hanya Penjelasan Pasal 458 ayat (1) dan Pasal 466 ayat (1) yang berubah — ancaman pidananya tetap sama.",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2026",
+   "id": "uu-1-2026",
+   "kategori": "Pidana",
+   "nama": "UU Penyesuaian Pidana",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Menyesuaikan ancaman pidana sejumlah pasal KUHP dengan perkembangan hukum, termasuk memperbarui rumusan Pasal 473 tentang pemerkosaan.",
+     "pasal": "Pasal 473"
+    }
+   ],
+   "ringkasan": "Undang-undang yang menyesuaikan ancaman pidana dalam KUHP baru agar selaras dengan perkembangan hukum — termasuk memperbarui ketentuan pemerkosaan.",
+   "status": "Berlaku",
+   "tahun": 2026,
+   "judul": "Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana",
+   "nomor": 1,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-1-2026"
+  },
+  {
+   "catatan": "",
+   "dpr": "https://jdih.dpr.go.id/setjen/index/id/Undang-undang-BAGIAN-PERTIMBANGAN-DAN-DOKUMENTASI-INFORMASI-HUKUM/year/2011",
+   "id": "uu-12-2011",
+   "kategori": "Pemilu & Politik",
+   "nama": "UU Pembentukan Peraturan",
+   "pasal_penting": [
+    {
+     "ancaman": "—",
+     "isi": "Hierarki peraturan perundang-undangan: UUD 1945, Ketetapan MPR, UU/Perppu, PP, Perpres, Perda Provinsi, dan Perda Kabupaten/Kota.",
+     "pasal": "Pasal 7"
+    }
+   ],
+   "ringkasan": "Aturan tentang cara membuat peraturan: hierarki undang-undang, siapa yang berwenang membuat apa, dan bagaimana sebuah UU disusun dan diundangkan.",
+   "status": "Diubah",
+   "tahun": 2011,
+   "judul": "Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-Undangan",
+   "nomor": 12,
+   "pasal_id": "https://pasal.id/peraturan/uu/uu-12-2011"
+  }
+ ],
+ "sumber": "Metadata (nomor, tahun, status) dari indeks pasal.id; pasal dan ancaman diverifikasi dari teks resmi UU pada 9 Des 2026."
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CariPasal — Cari pasal apa saja, dijelaskan dengan bahasa sehari-hari</title>
+<meta name="description" content="CariPasal: cari undang-undang Indonesia dan cari kasus sehari-hari — UU apa, pasal apa, ancaman pidana berapa tahun. Dijelaskan dengan bahasa sehari-hari.">
+<link rel="canonical" href="https://caripasal.vercel.app/">
+<meta name="google-site-verification" content="GIo1dkjgeONlnT0xRs7Q9Qqzi9hRsYz9WyQzS9-uGG8" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
+      <g stroke="#f2c94c" stroke-width="5" fill="none" stroke-linecap="round">
+        <line x1="50" y1="12" x2="50" y2="78"/>
+        <line x1="22" y1="24" x2="78" y2="24"/>
+        <line x1="22" y1="24" x2="14" y2="46"/><line x1="22" y1="24" x2="30" y2="46"/>
+        <line x1="78" y1="24" x2="70" y2="46"/><line x1="78" y1="24" x2="86" y2="46"/>
+        <path d="M8 46 Q22 58 36 46"/><path d="M64 46 Q78 58 92 46"/>
+        <line x1="34" y1="78" x2="66" y2="78"/><line x1="50" y1="78" x2="50" y2="86"/>
+      </g>
+      <circle cx="50" cy="10" r="5" fill="#f2c94c"/>
+    </svg>
+    <span><span class="logo-name"><b>Cari</b>Pasal</span>
+    <span class="logo-tag">Hukum Indonesia, bahasa sehari-hari</span></span>
+  </a>
+  <span class="spacer"></span>
+  <a class="navlink" href="#kasus">Cari Kasus</a>
+  <a class="navlink" href="#uu">Cari UU</a>
+  <a class="navlink" href="#unggulan">UU Unggulan</a>
+  <a class="navlink" href="#kuis">Kuis</a>
+</header>
+
+<section class="hero">
+  <div class="scales-wrap">
+    <svg class="themis" viewBox="0 0 200 200" aria-hidden="true">
+      <g stroke="#f2c94c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="100" cy="14" r="5" fill="#f2c94c" stroke="none"/>
+        <circle cx="100" cy="30" r="11"/>
+        <line x1="89" y1="28" x2="111" y2="28" stroke-width="5"/>
+        <path d="M111 28 q7 2 5 9"/>
+        <path d="M89 26 Q85 16 94 13"/>
+        <path d="M111 26 Q115 16 106 13"/>
+        <line x1="100" y1="41" x2="100" y2="48"/>
+        <path d="M78 54 Q100 45 122 54 L130 170 Q100 180 70 170 Z"/>
+        <path d="M100 62 L100 172"/>
+        <path d="M88 62 L83 170"/>
+        <path d="M112 62 L117 170"/>
+        <line x1="82" y1="56" x2="46" y2="80"/>
+        <line x1="46" y1="80" x2="46" y2="98"/>
+        <line x1="14" y1="98" x2="78" y2="98"/>
+        <line x1="24" y1="98" x2="19" y2="114"/><line x1="24" y1="98" x2="29" y2="114"/>
+        <path d="M15 114 Q24 124 33 114"/>
+        <line x1="68" y1="98" x2="63" y2="114"/><line x1="68" y1="98" x2="73" y2="114"/>
+        <path d="M59 114 Q68 124 77 114"/>
+        <line x1="118" y1="56" x2="148" y2="68"/>
+        <line x1="138" y1="73" x2="158" y2="73" stroke-width="5"/>
+        <path d="M144 73 L152 73 L152 128 L148 140 L144 128 Z" fill="#f2c94c" stroke="none"/>
+      </g>
+    </svg>
+  </div>
+  <h1><b>Cari</b>Pasal</h1>
+  <p class="tagline">Cari pasal apa saja, dijelaskan dengan bahasa sehari-hari.</p>
+  <div class="stats">
+    <div class="stat"><b id="stat-uu">1.903</b><span>Undang-Undang di indeks</span></div>
+    <div class="stat"><b id="stat-kasus">—</b><span>Kasus dipetakan</span></div>
+    <div class="stat"><b id="stat-kat">—</b><span>Kategori hukum</span></div>
+    <div class="stat"><b id="stat-unggulan">—</b><span>UU Unggulan dibahas</span></div>
+  </div>
+</section>
+
+<div class="tabs" role="tablist">
+  <button class="tab active" data-tab="kasus" role="tab">⚖️ Cari Kasus</button>
+  <button class="tab" data-tab="uu" role="tab">📜 Cari Undang-Undang</button>
+  <button class="tab" data-tab="unggulan" role="tab">⭐ UU Unggulan</button>
+  <button class="tab" data-tab="kuis" role="tab">🧠 Kuis Hukum</button>
+</div>
+
+<main>
+  <!-- ======= CARI KASUS ======= -->
+  <section class="panel active" id="panel-kasus">
+    <h2>Cari Kasus</h2>
+    <p class="hint">Ketik kasus dengan bahasa sehari-hari — mis. <b>pembunuhan</b>, <b>mencuri motor</b>, <b>KDRT</b>, <b>penipuan online</b>, <b>narkoba</b>, <b>korupsi</b> — dan lihat UU apa, pasal apa, dan ancaman pidananya.</p>
+    <div class="searchrow">
+      <input id="case-q" type="search" placeholder="Contoh: pembunuhan, mencuri motor, KDRT…" autocomplete="off">
+      <button id="case-btn">Cari</button>
+    </div>
+    <div class="chips" id="case-chips"></div>
+    <div class="grid" id="case-results"></div>
+    <p class="count-note" id="case-count"></p>
+    <div class="note">⚠️ Informasi ini bersifat edukasi umum, <b>BUKAN nasihat hukum</b>. Putusan akhir ada di pengadilan; konsultasikan ke advokat untuk kasus nyata.</div>
+  </section>
+
+  <!-- ======= CARI UU ======= -->
+  <section class="panel" id="panel-uu">
+    <h2>Cari Undang-Undang</h2>
+    <p class="hint">Indeks lengkap <b>1.903 UU</b> — cari berdasarkan judul, nomor, atau tahun. Klik kartu untuk melihat detail dan tautan resmi.</p>
+    <div class="searchrow">
+      <input id="law-q" type="search" placeholder="Contoh: KUHP, narkotika, 1 tahun 2023…" autocomplete="off">
+      <button id="law-btn">Cari</button>
+    </div>
+    <div class="chips" id="law-status-chips">
+      <button class="chip on" data-status="">Semua</button>
+      <button class="chip" data-status="Berlaku">Berlaku</button>
+      <button class="chip" data-status="Diubah">Diubah</button>
+      <button class="chip" data-status="Dicabut">Dicabut</button>
+    </div>
+    <div class="grid" id="law-results"></div>
+    <button class="more" id="law-more">Tampilkan lebih banyak</button>
+    <p class="count-note" id="law-count"></p>
+  </section>
+
+  <!-- ======= UU UNGGULAN ======= -->
+  <section class="panel" id="panel-unggulan">
+    <h2>UU Unggulan</h2>
+    <p class="hint">Undang-undang yang paling sering dicari, dibahas dengan ringkasan bahasa sederhana + pasal-pasal pentingnya. Klik kartu untuk detail lengkap.</p>
+    <div class="chips" id="feat-chips"></div>
+    <div class="grid" id="feat-results"></div>
+  </section>
+
+  <!-- ======= KUIS ======= -->
+  <section class="panel" id="panel-kuis">
+    <h2>Kuis Hukum</h2>
+    <p class="hint">Uji pengetahuan hukum kamu — 5 soal pilihan ganda dari data terverifikasi di aplikasi ini.</p>
+    <div id="quiz-box">
+      <p class="quiz-progress" id="quiz-progress"></p>
+      <p class="quiz-q" id="quiz-q"></p>
+      <div id="quiz-opts"></div>
+      <p id="quiz-explain" class="hint"></p>
+      <button class="more" id="quiz-next" style="display:none">Soal berikutnya →</button>
+      <button class="more" id="quiz-start">Mulai kuis</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h3><b>Cari</b>Pasal</h3>
+    <p>Cari pasal apa saja, dijelaskan dengan bahasa sehari-hari.</p>
+    <div class="disc">⚠️ <b>Disclaimer:</b> Informasi di situs ini bersifat edukasi umum, <b>BUKAN nasihat hukum</b>. Putusan akhir ada di pengadilan; konsultasikan ke advokat untuk kasus nyata. Data pasal dan ancaman pidana diverifikasi dari teks resmi UU (peraturan.info / pasal.id) pada 9 Desember 2026. Yang belum terverifikasi tidak dimasukkan.</div>
+    <p>Sumber data: <a href="https://pasal.id/jelajahi/uu" target="_blank" rel="noopener">pasal.id</a> (indeks UU) · <a href="https://jdih.dpr.go.id/" target="_blank" rel="noopener">JDIH DPR</a> · <a href="https://peraturan.bpk.go.id/" target="_blank" rel="noopener">JDIH BPK</a> · <a href="https://peraturan.info/" target="_blank" rel="noopener">peraturan.info</a></p>
+    <p>© 2026 CariPasal — dibuat untuk edukasi hukum Indonesia.</p>
+  </div>
+</footer>
+
+<!-- ======= MODAL DETAIL ======= -->
+<div class="modal-back" id="modal-back">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="close-x" id="modal-close" aria-label="Tutup">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<!-- ======= CHATBOT TANYA HUKUM ======= -->
+<button class="chat-fab" id="chat-fab" aria-label="Buka Tanya Hukum">⚖️</button>
+<div class="chat-panel" id="chat-panel" aria-label="Chatbot Tanya Hukum">
+  <div class="chat-head">
+    <span class="avatar">⚖️</span>
+    <span><b>Tanya Hukum</b><small>Chatbot di dalam CariPasal — jawab dari data terverifikasi</small></span>
+    <button class="x" id="chat-close" aria-label="Tutup chat">✕</button>
+  </div>
+  <div class="chat-body" id="chat-body"></div>
+  <div class="chat-chips" id="chat-chips"></div>
+  <button class="chat-chips-toggle" id="chat-chips-toggle">Pertanyaan cepat ▾</button>
+  <div class="chat-input">
+    <input id="chat-text" type="text" placeholder="Tanya hukum… mis. pembunuhan dihukum berapa tahun?" autocomplete="off">
+    <button id="chat-send">Kirim</button>
+  </div>
+  <div class="chat-disclaimer">Saya bukan pengacara — ini info edukasi, bukan nasihat hukum.</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
